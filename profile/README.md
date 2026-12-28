@@ -20,10 +20,10 @@ This is the open educational resources repository of the School of Life and Envi
 ![Contributors](https://img.shields.io/badge/Contributors-8-8f9ec9?style=for-the-badge)
 
 ![Stars](https://img.shields.io/badge/Stars-96-fcc419?style=for-the-badge)
-![Forks](https://img.shields.io/badge/Forks-112-2ea043?style=for-the-badge)
-![Merged PRs](https://img.shields.io/badge/Merged_PRs-339-276DC3?style=for-the-badge)
+![Forks](https://img.shields.io/badge/Forks-113-2ea043?style=for-the-badge)
+![Merged PRs](https://img.shields.io/badge/Merged_PRs-349-276DC3?style=for-the-badge)
 
-<sub>Auto-updated weekly · last updated 2026-12-21</sub>
+<sub>Auto-updated weekly · last updated 2026-12-28</sub>
 
 </div>
 <!-- STATS:END -->
